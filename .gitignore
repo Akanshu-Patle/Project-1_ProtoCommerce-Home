@@ -6,3 +6,4 @@ reports/
 report.html
 assets/
 *.html
+!Reports/.gitkeep
